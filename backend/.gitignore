@@ -1,0 +1,6 @@
+.env 
+chatbot_env2/
+venv/
+env
+cle.txt
+requirements.txt
